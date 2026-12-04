@@ -1,0 +1,8 @@
+{
+    "students": [
+      { "id": 1, "name": "Alice Dupont", "age": 21 },
+      { "id": 2, "name": "Bob Martin", "age": 22 },
+      { "id": 3, "name": "Clara Durand", "age": 20 }
+    ]
+  }
+  
